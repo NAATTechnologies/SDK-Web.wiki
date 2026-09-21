@@ -64,3 +64,6 @@
 
 # SDK Bimetrics by steps
 [Uso](WebSDK-Biometrics-by-steps)
+
+# SDK Fad web click
+[Uso](WebSDK-Fad-web-click)
