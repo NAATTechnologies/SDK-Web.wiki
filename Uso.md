@@ -15,7 +15,7 @@ const FAD_SDK = new FadSDK(token, options);
 |options.baseUrl|No| Define la o las URLs base que usará el SDK para realizar las peticiones. **Para conocer las URLs específicas, debe consultar la documentación oficial** |
 |options.metrics.requestId|No|Identificador único del proceso para obtener trazabilidad a través de métricas |
 > :warning: Para FadWeb4
-> Para el caso concreto de procesos que sean utilizando el producto de FadWeb4 no es necesario incluir un token al generar una instancia de _FadSDK_. Revisa el ejemplo [aquí](https://github.com/NAATTechnologies/Web/blob/master/examples/fadweb/fadweb-example.js) 
+> Para el caso concreto de procesos que sean utilizando el producto de FadWeb4 no es necesario incluir un token al generar una instancia de _FadSDK_. Revisa el ejemplo [aquí](https://github.com/NAATTechnologies/SDK-Web/blob/master/examples/npm/src/fadweb/fadweb-example.ts) 
 
 
 > :warning: DEPRECADO
